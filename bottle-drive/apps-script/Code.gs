@@ -58,7 +58,7 @@ var SETTINGS_SEED = [
   ['cutoff_time', '6 pm', 'Time of the cutoff, e.g. "6 pm" or "18:00". Confirmed: 6 pm.'],
   ['holiday_cutoff_day', 'Monday', 'Cutoff weekday for a moved holiday pickup, in the week of the original Thursday (Mon Dec 21 for Dec 28, Mon Dec 28 for Jan 4).'],
   ['monthly_dates', '', 'Monthly pickup days after the drive, for donors who chose "Keep going after January". Comma-separated YYYY-MM-DD. Blank until the team picks them.'],
-  ['zones', 'Downtown/Beltline, SW, SE, NW, NE', 'Calgary areas in the "Area of the city" menu, comma-separated. Red Deer is one area and has no menu.'],
+  ['zones', 'NW, NE, SW, SE, Downtown/Beltline', 'Calgary areas in the "Area of the city" menu, comma-separated. Red Deer is one area and has no menu.'],
   ['zones_note', '-', 'Extra text in the FAQ "Which areas do you cover?" answer. "-" hides it.'],
   ['accepted_list', 'That means aluminum cans, plastic and glass bottles, juice boxes and cartons, drink pouches, and milk and milk-alternative containers. We can’t take non-beverage containers, broken glass or anything still full.', 'Extra text in the FAQ "What can I donate?" answer.'],
   ['prep_rules', 'Just empty them out, no liquid left. Lids on are fine, and no sorting needed.', 'Prep text in the "What we take" box.'],
@@ -942,14 +942,14 @@ function setup() {
   var have = st.getLastRow() > 1 ? st.getRange(2, 1, st.getLastRow() - 1, 1).getValues().map(function (r) { return String(r[0]); }) : [];
   SETTINGS_SEED.forEach(function (r) { if (have.indexOf(r[0]) === -1) st.appendRow(r); });
   // Fill in confirmed values where a row is still blank (never overwrites an edit),
-  // and swap the first version's placeholder zone list for the confirmed one.
-  var OLD_DEFAULTS = { zones: 'South, North, East, West, Downtown' };
+  // and swap an earlier default zone list for the current one.
+  var OLD_DEFAULTS = { zones: ['South, North, East, West, Downtown', 'Downtown/Beltline, SW, SE, NW, NE'] };
   var rows = st.getRange(2, 1, st.getLastRow() - 1, 3).getValues();
   rows.forEach(function (row, i) {
     var seed = SETTINGS_SEED.filter(function (r) { return r[0] === String(row[0]).trim(); })[0];
     if (!seed || seed[1] === '') return;
     var cur = cellText_(row[1]);
-    if (cur === '' || cur === OLD_DEFAULTS[seed[0]]) {
+    if (cur === '' || (OLD_DEFAULTS[seed[0]] || []).indexOf(cur) !== -1) {
       st.getRange(i + 2, 2).setValue(seed[1]);
       st.getRange(i + 2, 3).setValue(seed[2]);
     }

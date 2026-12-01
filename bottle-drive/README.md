@@ -49,7 +49,7 @@ Everything shown on the page as `[BRACKETS]` is a row in the Sheet's **Settings*
 - `end_date`: the last weekly pickup, Thu Jan 28, 2027.
 - `monthly_dates`: pickup days after the drive for donors who ticked "Keep going after January, once a month" (column `monthly_after` in Signups). Blank until the team picks them. Once filled in, those days show on the team page and in those donors' My pickup.
 - `partners`: one venue per line, `Name | logo URL | website`. The logo grid stays hidden until 3 venues are listed.
-- `zones`: the Calgary "Area of the city" menu options (Downtown/Beltline, SW, SE, NW, NE). Red Deer is one area: Red Deer donors don't see the menu and are saved with zone `Red Deer`.
+- `zones`: the Calgary "Area of the city" menu options (NW, NE, SW, SE, Downtown/Beltline). Red Deer is one area: Red Deer donors don't see the menu and are saved with zone `Red Deer`.
 
 ## How a sign-up works
 
