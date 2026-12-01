@@ -556,7 +556,7 @@ textarea:focus-visible {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 60%;
+  object-position: center 30%;
   z-index: -2;
 }
 
@@ -574,12 +574,12 @@ textarea:focus-visible {
   display: block;
 }
 
-/* Mobile: bias the crop toward the open sky (avoids slicing the right-edge
-   crew member) and strengthen the scrim so body copy stays legible over
+/* Mobile: keep the crop centred on the group's faces and strengthen the
+   scrim so body copy stays legible over the busier centre of the photo. */
    the busier centre of the photo. */
 @media (max-width: 760px) {
   .hero-bg {
-    object-position: 40% 60%;
+    object-position: 50% 30%;
   }
   .hero::after {
     background:
