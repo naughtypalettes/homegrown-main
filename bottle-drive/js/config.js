@@ -19,16 +19,16 @@ window.HG_CONFIG = {
   // Leave it blank and the form runs in PREVIEW mode: nothing is saved or emailed.
   appsScriptUrl: 'https://script.google.com/macros/s/AKfycby1-kI9XjOiCLF1TwzS5i3WaT8ya2A3eG37Gc2MN2SSXyBJuVIZqsuRqOuy1fFfFxp_dw/exec',
 
-  // Links in the header and footer. '#' = not set yet.
+  // Links in the header and footer (also hard-coded in the HTML as a no-JS fallback).
   links: {
-    home: '#',
-    about: '#',
-    programs: '#',
-    events: '#',
-    sparks: '#',
+    home: '/',
+    about: '/#pipeline',
+    programs: '/#programs',
+    events: 'https://www.zeffy.com/en-CA/ticketing/stonyslope-the-homegrown-short-film-showcase--2026',
+    sparks: '/sparks',
     instagram: 'https://www.instagram.com/weare.homegrown/',
-    discord: '#',
-    emailList: '#'
+    discord: 'https://discord.gg/K6RRTGsyr2',
+    emailList: 'https://wearehomegrown.kit.com/a77880c4d2'
   },
 
   settings: {
