@@ -576,7 +576,6 @@ textarea:focus-visible {
 
 /* Mobile: keep the crop centred on the group's faces and strengthen the
    scrim so body copy stays legible over the busier centre of the photo. */
-   the busier centre of the photo. */
 @media (max-width: 760px) {
   .hero-bg {
     object-position: 50% 30%;
