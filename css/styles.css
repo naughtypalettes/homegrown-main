@@ -1145,6 +1145,96 @@ textarea:focus-visible {
 
 
 /* ==========================================================================
+   Holiday Bottle Drive announcement (colours from /bottle-drive)
+   ========================================================================== */
+
+.bottle-drive-section {
+  position: relative;
+  background: #101e37;
+  color: var(--color-paper);
+  padding: clamp(3.5rem, 7vw, 6rem) 0 clamp(3rem, 6vw, 5rem);
+  overflow: hidden;
+}
+
+/* Pixel bunting stripe along the top edge */
+.bottle-drive-section::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 10px;
+  background: repeating-linear-gradient(90deg, #ce5352 0 24px, #edbe69 24px 48px, #5595a6 48px 72px);
+}
+
+.bottle-drive-grid {
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.bottle-drive-section .eyebrow.gold {
+  color: #edbe69;
+}
+
+.bottle-drive-copy h2 {
+  font-size: clamp(1.85rem, 3.8vw, 2.75rem);
+  margin-top: 0.5rem;
+}
+
+.bottle-drive-copy > p {
+  margin-top: 1rem;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  max-width: 40rem;
+  color: var(--color-hero-lede);
+}
+
+.bottle-drive-facts {
+  list-style: none;
+  margin: 1.5rem 0 2rem;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.bottle-drive-facts li {
+  background: #edbe69;
+  color: #101e37;
+  font-weight: var(--weight-bold);
+  font-size: 0.9rem;
+  padding: 0.45rem 0.85rem;
+  border: 2px solid #0a1428;
+  box-shadow: 4px 4px 0 #0a1428;
+}
+
+.bottle-drive-art {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.bottle-drive-art img {
+  image-rendering: pixelated;
+  height: auto;
+}
+
+.bottle-drive-art img:first-child {
+  width: min(42vw, 220px);
+}
+
+.bottle-drive-art img:last-child {
+  width: min(33vw, 170px);
+}
+
+@media (min-width: 900px) {
+  .bottle-drive-grid {
+    grid-template-columns: 1.4fr 1fr;
+    gap: 3rem;
+  }
+}
+
+/* ==========================================================================
    Newsletter signup
    ========================================================================== */
 
