@@ -42,7 +42,7 @@ window.HG_CONFIG = {
     holiday_cutoff_day: 'Monday',  // in the two holiday weeks (Mon Dec 21, Mon Dec 28)
     bags_out_time: '10 am',
     contact_email: 'community@wearehomegrown.ca', // public contact + reply-to on donor emails
-    zones: 'Downtown/Beltline, SW, SE, NW, NE', // Calgary. Red Deer is one area.
+    zones: 'NW, NE, SW, SE, Downtown/Beltline', // Calgary. Red Deer is one area.
     zones_note: '-',
     accepted_list: 'That means aluminum cans, plastic and glass bottles, juice boxes and cartons, drink pouches, and milk and milk-alternative containers. We can’t take non-beverage containers, broken glass or anything still full.',
     prep_rules: 'Just empty them out, no liquid left. Lids on are fine, and no sorting needed.',
