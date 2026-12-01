@@ -24,7 +24,6 @@ window.HG_CONFIG = {
     home: '/',
     about: '/#pipeline',
     programs: '/#programs',
-    events: 'https://www.zeffy.com/en-CA/ticketing/stonyslope-the-homegrown-short-film-showcase--2026',
     sparks: '/sparks',
     instagram: 'https://www.instagram.com/weare.homegrown/',
     discord: 'https://discord.gg/K6RRTGsyr2',
