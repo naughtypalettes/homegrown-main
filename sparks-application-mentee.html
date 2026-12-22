@@ -249,8 +249,8 @@ function intro(){
   <p class="lbl kick" style="color:var(--soft)">SPARKS 2027</p>
   <h1 class="word" style="margin-top:10px">Sparks</h1>
   <p class="lede">A working mentor. A real project. Take your story from idea to finished.</p>
-  <p class="sub">Strategic Pathways for Artists to Rise with Knowledge &amp; Support: a no-cost, project-based mentorship from Homegrown Arts &amp; Media Collective for creative storytellers in and around Calgary.</p>
-  <div class="callout"><p>Apply if you:</p><ul><li>Are a creative storyteller: writer, filmmaker, photographer, digital creator and more</li><li>Have a current creative project you’re eager to see become a reality</li><li>Are a post-secondary student about to graduate, or began your craft in the last 5 years</li><li>Live in or around Calgary, Alberta</li></ul></div>
+  <p class="sub">Strategic Pathways for Artists to Rise with Knowledge &amp; Support: a no-cost, project-based mentorship from Homegrown Arts &amp; Media Collective for creative storytellers across Alberta.</p>
+  <div class="callout"><p>Apply if you:</p><ul><li>Are a creative storyteller: writer, filmmaker, photographer, digital creator and more</li><li>Have a current creative project you’re eager to see become a reality</li><li>Are a post-secondary student about to graduate, or began your craft in the last 5 years</li><li>Live anywhere in Alberta (remote participation is welcome)</li></ul></div>
   <div class="facts lbl"><span><b>3</b> parts</span><span><b>${FIELDS}</b> questions</span><span>Progress saves on this device</span></div>
   <p class="sub">Take the time you need. The detail in your answers helps us match you with the right mentor and support your vision. Questions? Email <b style="color:var(--ink)">${CONTACT}</b>.</p>
   <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:30px"><button class="btn" data-act="start" type="button">${resume?'Pick up where you left off':'Start my application'} →</button>${resume?'<button class="btn ghost" data-act="restart" type="button">Start over</button>':''}</div></div>`;
@@ -339,7 +339,7 @@ stage.addEventListener('click',ev=>{
   if(act==='kit'){A.kit[v]=A.kit[v]==='have'?'need':A.kit[v]==='need'?undefined:'have';render();return}
   if(act==='path'){A.paths=A.paths.includes(v)?A.paths.filter(x=>x!==v):[...A.paths,v];render();return}
   if(act==='goto'){A._return=S.findIndex(s=>s.id==='review');return go(S.findIndex(s=>s.id===v))}
-  if(act==='share'){const txt='I just applied to SPARKS, a no-cost mentorship for emerging storytellers in Calgary from Homegrown Arts & Media Collective. If you’ve got a project you want to make real, apply too.';try{navigator.clipboard.writeText(txt).then(()=>toast('Copied'),()=>toast('Couldn’t copy'))}catch(e){toast('Couldn’t copy')}return}
+  if(act==='share'){const txt='I just applied to SPARKS, a no-cost mentorship for emerging storytellers across Alberta from Homegrown Arts & Media Collective. If you’ve got a project you want to make real, apply too.';try{navigator.clipboard.writeText(txt).then(()=>toast('Copied'),()=>toast('Couldn’t copy'))}catch(e){toast('Couldn’t copy')}return}
   if(act==='again'){A={media:{},kit:{},paths:[],sched:{}};sent=false;return go(0)}
 });
 stage.addEventListener('keydown',ev=>{if(ev.key!=='Enter')return;const tg=ev.target.tagName;if(tg==='INPUT'||(tg==='TEXTAREA'&&(ev.metaKey||ev.ctrlKey))){ev.preventDefault();next()}});

@@ -337,7 +337,7 @@ stage.addEventListener('click',ev=>{
   if(act==='path'){A.paths=A.paths.includes(v)?A.paths.filter(x=>x!==v):[...A.paths,v];render();return}
   if(act==='align'){const x=t.dataset.x;A.align[x]=A.align[x]===v?undefined:v;render();return}
   if(act==='goto'){A._return=S.findIndex(s=>s.id==='review');return go(S.findIndex(s=>s.id===v))}
-  if(act==='share'){const txt='I just applied to mentor with SPARKS, a no-cost mentorship for emerging storytellers in Calgary from Homegrown Arts & Media Collective. If you’ve got 5+ years in your craft, apply to mentor too.';try{navigator.clipboard.writeText(txt).then(()=>toast('Copied'),()=>toast('Couldn’t copy'))}catch(e){toast('Couldn’t copy')}return}
+  if(act==='share'){const txt='I just applied to mentor with SPARKS, a no-cost mentorship for emerging storytellers across Alberta from Homegrown Arts & Media Collective. If you’ve got 5+ years in your craft, apply to mentor too.';try{navigator.clipboard.writeText(txt).then(()=>toast('Copied'),()=>toast('Couldn’t copy'))}catch(e){toast('Couldn’t copy')}return}
   if(act==='again'){A=blank();sent=false;return go(0)}
 });
 stage.addEventListener('keydown',ev=>{if(ev.key!=='Enter')return;const tg=ev.target.tagName;if(tg==='INPUT'||(tg==='TEXTAREA'&&(ev.metaKey||ev.ctrlKey))){ev.preventDefault();next()}});
